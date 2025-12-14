@@ -1,0 +1,6 @@
+@import "tailwindcss";
+.SearchBtn{
+    background-color: rgb(177, 175, 175);
+    border-radius: 8px;
+    padding: 10px;
+}
